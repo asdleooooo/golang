@@ -1,8 +1,12 @@
 package main
 
+import (
+	"fmt"
+	"unsafe"
+)
+
 // 算数运算符(熟悉)
 // 加减乘除(整除)以及取余
-import "fmt"
 
 func main() {
 	a := 10
@@ -13,6 +17,7 @@ func main() {
 	fmt.Println(a * b)
 	fmt.Println(a / b)
 	fmt.Println(a % b)
+	fmt.Printf("bit大小%d", unsafe.Sizeof(a))
 }
 
 // 位运算符(不熟悉)
